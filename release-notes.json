@@ -152,6 +152,26 @@
           "RelNotes is now in /opt/release-notes.json"
         ]
       }
+      {
+        "timmay-prod_EE_version": "2.2",
+        "tims_release_date": "November 27, 2026",
+        "query_centos_stream_ver": "rpm -q centos-stream-release",
+        "centos_stream_release": "centos-stream-release-9.0-36.el9.noarch",  
+        "python_version": "3.12.12",
+        "ansible_version": "14.6.0",
+        "ansible_core_version": "2.21.6",
+        "community.crypto": "3.5.1",
+        "community.hashi_vault": "7.1.0",
+        "cisco.ios": "11.6.0",
+        "cisco.ise": "not included",
+        "cisco.fmcansible": "not included",
+        "awx.awx": "24.6.1",
+        "details": [
+          "Refreshed the existing CentOS Stream 9-based execution environment and its Python dependencies.",
+          "Updated Ansible Core from 2.20.5 to 2.21.6. The Python runtime remains at 3.12.12.",
+          "The local v2.2-rc1 candidate passed the ansible --version smoke test. AAP job validation is pending."
+        ]
+       }
     ]
   }
 }
